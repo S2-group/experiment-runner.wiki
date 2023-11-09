@@ -9,7 +9,7 @@ Experiment Runner is a generic framework to automatically execute measurement-ba
   * [Experiment Events](https://github.com/S2-group/experiment-runner/wiki/Features#Experiment-events)
 * [Running](https://github.com/S2-group/experiment-runner/wiki/Running)
   * [Requirements](https://github.com/S2-group/experiment-runner/wiki/Running#requirements)
-* [Plugins & Uses](https://github.com/S2-group/experiment-runner/wiki/Plugins)
+* [Plugins & Uses](https://github.com/S2-group/experiment-runner/wiki/Plugins-&-Uses)
   * [CarbonCodeWrapper](https://github.com/S2-group/experiment-runner/tree/master/experiment-runner/Plugins#codecarbonwrapperpy) (plugin)
   * [WattsUpPro](https://github.com/S2-group/experiment-runner/tree/master/experiment-runner/Plugins#wattsuppropy) (plugin)
   * [Linux PS](https://github.com/S2-group/experiment-runner/tree/master/examples/linux-ps-profiling#ps-profiler) (use)
