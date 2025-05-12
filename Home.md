@@ -19,4 +19,4 @@ Experiment Runner is a generic framework to automatically execute measurement-ba
 * [Internal Details](https://github.com/S2-group/experiment-runner/wiki/Internal-Details)
 
 Demo:
-<iframe width="560" height="315" src="https://www.youtube.com/embed/oIt1vA7dgGI?si=dcT741AK56mxkRTN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+[![ER Demo](http://img.youtube.com/vi/oIt1vA7dgGI&t/0.jpg)](http://www.youtube.com/watch?v=oIt1vA7dgGI&t "Experiment Runner Demo")
