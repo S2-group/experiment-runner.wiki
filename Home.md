@@ -20,4 +20,4 @@ Experiment Runner is a generic framework to automatically execute measurement-ba
 
 Demo:
 
-[![ER Demo](http://img.youtube.com/vi/oIt1vA7dgGI&t/0.jpg)](https://www.youtube.com/watch?v=dZRhKRHlGXI "Experiment Runner Demo")
+[![ER Demo](http://img.youtube.com/vi/dZRhKRHlGXI/0.jpg)](https://www.youtube.com/watch?v=dZRhKRHlGXI "Experiment Runner Demo")
